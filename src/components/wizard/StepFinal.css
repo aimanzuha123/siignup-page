@@ -1,0 +1,40 @@
+.review-card {
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4) var(--space-5);
+  margin: var(--space-2) 0 var(--space-6);
+}
+
+.review-card h3 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.review-card dl {
+  margin: 0;
+}
+
+.review-card dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--color-border);
+  font-size: 12.5px;
+}
+.review-card dl > div:last-child { border-bottom: none; }
+
+.review-card dt {
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+}
+
+.review-card dd {
+  margin: 0;
+  color: var(--color-text);
+  font-weight: 600;
+  text-align: right;
+}
